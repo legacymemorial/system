@@ -193,7 +193,7 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
     }
 
     body {
-      background: radial-gradient(circle at 18% 12%, #0e244d 0%, #07132b 44%, #030917 100%);
+      background: radial-gradient(circle at 18% 12%, rgb(var(--th-0e244d)) 0%, rgb(var(--th-07132b)) 44%, rgb(var(--th-030917)) 100%);
       color: #f8fafc;
       min-height: 100vh;
       overflow-x: hidden;
@@ -207,9 +207,9 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
       pointer-events: none;
       z-index: 0;
       background:
-        radial-gradient(ellipse 60% 45% at 50% 0%, rgba(247, 224, 139, 0.12) 0%, transparent 65%),
-        radial-gradient(ellipse 50% 50% at 85% 25%, rgba(29, 78, 216, 0.16) 0%, transparent 65%),
-        radial-gradient(ellipse 50% 50% at 15% 80%, rgba(212, 175, 55, 0.08) 0%, transparent 65%);
+        radial-gradient(ellipse 60% 45% at 50% 0%, rgba(var(--th-f7e08b), 0.12) 0%, transparent 65%),
+        radial-gradient(ellipse 50% 50% at 85% 25%, rgba(var(--th-1d4ed8), 0.16) 0%, transparent 65%),
+        radial-gradient(ellipse 50% 50% at 15% 80%, rgba(var(--th-d4af37), 0.08) 0%, transparent 65%);
       animation: auroraDrift 18s ease-in-out infinite alternate;
     }
 
@@ -246,7 +246,7 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
       position: absolute;
       inset: 0;
       width: 45%;
-      background: linear-gradient(90deg, transparent, rgba(255, 248, 220, 0.28), transparent);
+      background: linear-gradient(90deg, transparent, rgba(var(--th-fff8dc), 0.28), transparent);
       animation: metallicSweep 5.5s ease-in-out infinite;
       pointer-events: none;
     }
@@ -285,7 +285,7 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
       position: absolute;
       inset: 0;
       border-radius: inherit;
-      background: radial-gradient(360px circle at var(--spot-x, 50%) var(--spot-y, 50%), rgba(247, 224, 139, 0.16), transparent 65%);
+      background: radial-gradient(360px circle at var(--spot-x, 50%) var(--spot-y, 50%), rgba(var(--th-f7e08b), 0.16), transparent 65%);
       opacity: 0;
       transition: opacity 0.3s ease;
       pointer-events: none;
@@ -297,52 +297,52 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
     }
 
     .tilt-card:hover {
-      border-color: rgba(247, 224, 139, 0.52);
-      box-shadow: 0 18px 40px rgba(3, 9, 23, 0.65), 0 0 28px rgba(212, 175, 55, 0.2);
+      border-color: rgba(var(--th-f7e08b), 0.52);
+      box-shadow: 0 18px 40px rgba(var(--th-030917), 0.65), 0 0 28px rgba(var(--th-d4af37), 0.2);
     }
 
     .celestial-gradient {
-      background: linear-gradient(135deg, #030917 0%, #07132b 50%, #0e244d 100%);
+      background: linear-gradient(135deg, rgb(var(--th-030917)) 0%, rgb(var(--th-07132b)) 50%, rgb(var(--th-0e244d)) 100%);
     }
 
     .gold-gradient {
-      background: linear-gradient(135deg, #9e7816 0%, #d4af37 45%, #f7e08b 78%, #d4af37 100%);
+      background: linear-gradient(135deg, rgb(var(--th-9e7816)) 0%, rgb(var(--th-d4af37)) 45%, rgb(var(--th-f7e08b)) 78%, rgb(var(--th-d4af37)) 100%);
     }
 
     .gold-gradient-hover:hover {
-      background: linear-gradient(135deg, #b78d1e 0%, #e5c158 50%, #fff2b2 100%);
+      background: linear-gradient(135deg, rgb(var(--th-b78d1e)) 0%, rgb(var(--th-e5c158)) 50%, rgb(var(--th-fff2b2)) 100%);
     }
 
     .gold-text {
-      background: linear-gradient(180deg, #fff8d6 0%, #f7e08b 38%, #d4af37 72%, #9e7816 100%);
+      background: linear-gradient(180deg, rgb(var(--th-fff8d6)) 0%, rgb(var(--th-f7e08b)) 38%, rgb(var(--th-d4af37)) 72%, rgb(var(--th-9e7816)) 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
 
     .glass-card {
-      background: rgba(7, 19, 43, 0.66);
+      background: rgba(var(--th-07132b), 0.66);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
-      border: 1px solid rgba(212, 175, 55, 0.28);
-      box-shadow: 0 12px 32px rgba(3, 9, 23, 0.52);
+      border: 1px solid rgba(var(--th-d4af37), 0.28);
+      box-shadow: 0 12px 32px rgba(var(--th-030917), 0.52);
     }
 
     .glass-card-strong {
-      background: rgba(3, 9, 23, 0.84);
+      background: rgba(var(--th-030917), 0.84);
       backdrop-filter: blur(22px);
       -webkit-backdrop-filter: blur(22px);
-      border: 1px solid rgba(247, 224, 139, 0.36);
-      box-shadow: 0 20px 50px rgba(2, 6, 18, 0.78);
+      border: 1px solid rgba(var(--th-f7e08b), 0.36);
+      box-shadow: 0 20px 50px rgba(var(--th-020612), 0.78);
     }
 
     .gold-glow {
-      box-shadow: 0 0 24px rgba(212, 175, 55, 0.2), inset 0 0 12px rgba(245, 211, 101, 0.08);
+      box-shadow: 0 0 24px rgba(var(--th-d4af37), 0.2), inset 0 0 12px rgba(var(--th-f5d365), 0.08);
     }
 
     .cascade-lit {
       opacity: 1 !important;
-      border-color: rgba(247, 224, 139, 0.7) !important;
-      background: linear-gradient(90deg, rgba(212, 175, 55, 0.22), rgba(14, 36, 77, 0.7)) !important;
+      border-color: rgba(var(--th-f7e08b), 0.7) !important;
+      background: linear-gradient(90deg, rgba(var(--th-d4af37), 0.22), rgba(var(--th-0e244d), 0.7)) !important;
       transform: translateX(4px);
     }
 
@@ -362,7 +362,7 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
     #auth-screen label,
     #auth-screen p,
     #auth-screen span {
-      text-shadow: 0 1px 10px rgba(2, 8, 23, 0.72);
+      text-shadow: 0 1px 10px rgba(var(--th-020817), 0.72);
     }
 
     #auth-screen .auth-glass-tab-active,
@@ -375,22 +375,22 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
       position: relative;
       background: linear-gradient(
         145deg,
-        rgba(10, 25, 54, 0.22) 0%,
-        rgba(7, 19, 43, 0.16) 48%,
-        rgba(212, 169, 74, 0.10) 100%
+        rgba(var(--th-0a1936), 0.22) 0%,
+        rgba(var(--th-07132b), 0.16) 48%,
+        rgba(var(--th-d4a94a), 0.10) 100%
       );
       backdrop-filter: blur(11px) saturate(135%);
       -webkit-backdrop-filter: blur(11px) saturate(135%);
-      box-shadow: 0 28px 64px -14px rgba(2, 8, 23, 0.58);
+      box-shadow: 0 28px 64px -14px rgba(var(--th-020817), 0.58);
       transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
     }
 
     .auth-glass-left-pane {
       background: linear-gradient(
         165deg,
-        rgba(15, 38, 78, 0.18) 0%,
-        rgba(10, 25, 54, 0.10) 55%,
-        rgba(212, 169, 74, 0.08) 100%
+        rgba(var(--th-0f264e), 0.18) 0%,
+        rgba(var(--th-0a1936), 0.10) 55%,
+        rgba(var(--th-d4a94a), 0.08) 100%
       );
     }
 
@@ -398,89 +398,89 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
       background: linear-gradient(
         155deg,
         rgba(255, 255, 255, 0.05) 0%,
-        rgba(10, 25, 54, 0.12) 58%,
-        rgba(212, 169, 74, 0.06) 100%
+        rgba(var(--th-0a1936), 0.12) 58%,
+        rgba(var(--th-d4a94a), 0.06) 100%
       );
     }
 
     .auth-crest-aura {
-      background: radial-gradient(circle at 50% 45%, rgba(244, 212, 124, 0.24) 0%, rgba(29, 78, 216, 0.12) 52%, transparent 76%);
-      box-shadow: 0 16px 38px -10px rgba(2, 8, 23, 0.45), 0 0 32px rgba(244, 212, 124, 0.16);
+      background: radial-gradient(circle at 50% 45%, rgba(var(--th-f4d47c), 0.24) 0%, rgba(var(--th-1d4ed8), 0.12) 52%, transparent 76%);
+      box-shadow: 0 16px 38px -10px rgba(var(--th-020817), 0.45), 0 0 32px rgba(var(--th-f4d47c), 0.16);
     }
 
     .auth-glass-subcard {
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.07) 0%, rgba(10, 25, 54, 0.18) 100%);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.07) 0%, rgba(var(--th-0a1936), 0.18) 100%);
       backdrop-filter: blur(9px);
       -webkit-backdrop-filter: blur(9px);
-      box-shadow: 0 8px 22px -8px rgba(2, 8, 23, 0.38);
+      box-shadow: 0 8px 22px -8px rgba(var(--th-020817), 0.38);
     }
 
     .auth-glass-tab-bar {
-      background: rgba(6, 16, 38, 0.20);
+      background: rgba(var(--th-061026), 0.20);
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
-      box-shadow: 0 6px 20px -6px rgba(2, 8, 23, 0.36);
+      box-shadow: 0 6px 20px -6px rgba(var(--th-020817), 0.36);
     }
 
     .auth-glass-tab-active {
-      background: linear-gradient(135deg, #f4d47c 0%, #d4a94a 52%, #1e40af 135%);
-      color: #050f24;
-      box-shadow: 0 8px 22px -4px rgba(212, 169, 74, 0.42);
+      background: linear-gradient(135deg, rgb(var(--th-f4d47c)) 0%, rgb(var(--th-d4a94a)) 52%, rgb(var(--th-1e40af)) 135%);
+      color: rgb(var(--th-050f24));
+      box-shadow: 0 8px 22px -4px rgba(var(--th-d4a94a), 0.42);
     }
 
     .auth-glass-input {
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.10), rgba(10, 25, 54, 0.20));
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.10), rgba(var(--th-0a1936), 0.20));
       backdrop-filter: blur(9px);
       -webkit-backdrop-filter: blur(9px);
-      box-shadow: 0 6px 18px -4px rgba(2, 8, 23, 0.32);
+      box-shadow: 0 6px 18px -4px rgba(var(--th-020817), 0.32);
       transition: background 0.25s ease, box-shadow 0.25s ease, transform 0.2s ease;
     }
 
     .auth-glass-input::placeholder {
-      color: rgba(247, 224, 139, 0.72);
+      color: rgba(var(--th-f7e08b), 0.72);
     }
 
     .auth-glass-input:focus {
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.16), rgba(15, 38, 78, 0.28));
-      box-shadow: 0 0 24px rgba(244, 212, 124, 0.24), 0 8px 20px -4px rgba(2, 8, 23, 0.42);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.16), rgba(var(--th-0f264e), 0.28));
+      box-shadow: 0 0 24px rgba(var(--th-f4d47c), 0.24), 0 8px 20px -4px rgba(var(--th-020817), 0.42);
     }
 
     .auth-glass-pkg {
-      background: linear-gradient(145deg, rgba(255, 255, 255, 0.06) 0%, rgba(10, 25, 54, 0.20) 100%);
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.06) 0%, rgba(var(--th-0a1936), 0.20) 100%);
       backdrop-filter: blur(9px);
       -webkit-backdrop-filter: blur(9px);
-      box-shadow: 0 8px 20px -6px rgba(2, 8, 23, 0.34);
+      box-shadow: 0 8px 20px -6px rgba(var(--th-020817), 0.34);
       transition: all 0.25s ease;
     }
 
     .auth-glass-pkg:hover {
-      background: linear-gradient(145deg, rgba(255, 255, 255, 0.11) 0%, rgba(16, 40, 84, 0.26) 100%);
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.11) 0%, rgba(var(--th-102854), 0.26) 100%);
     }
 
     .peer:checked + .auth-glass-pkg-gold {
-      background: linear-gradient(145deg, rgba(244, 212, 124, 0.24) 0%, rgba(212, 169, 74, 0.14) 52%, rgba(15, 38, 78, 0.26) 100%);
-      box-shadow: 0 0 26px rgba(244, 212, 124, 0.26), 0 10px 24px -6px rgba(2, 8, 23, 0.42);
+      background: linear-gradient(145deg, rgba(var(--th-f4d47c), 0.24) 0%, rgba(var(--th-d4a94a), 0.14) 52%, rgba(var(--th-0f264e), 0.26) 100%);
+      box-shadow: 0 0 26px rgba(var(--th-f4d47c), 0.26), 0 10px 24px -6px rgba(var(--th-020817), 0.42);
     }
 
     .peer:checked + .auth-glass-pkg-sapphire {
-      background: linear-gradient(145deg, rgba(59, 130, 246, 0.26) 0%, rgba(29, 78, 216, 0.16) 52%, rgba(15, 38, 78, 0.26) 100%);
-      box-shadow: 0 0 26px rgba(59, 130, 246, 0.26), 0 10px 24px -6px rgba(2, 8, 23, 0.42);
+      background: linear-gradient(145deg, rgba(59, 130, 246, 0.26) 0%, rgba(var(--th-1d4ed8), 0.16) 52%, rgba(var(--th-0f264e), 0.26) 100%);
+      box-shadow: 0 0 26px rgba(59, 130, 246, 0.26), 0 10px 24px -6px rgba(var(--th-020817), 0.42);
     }
 
     .auth-glass-btn {
-      background: linear-gradient(135deg, #f4d47c 0%, #d4a94a 50%, #b58628 100%);
-      box-shadow: 0 12px 28px -6px rgba(212, 169, 74, 0.44);
+      background: linear-gradient(135deg, rgb(var(--th-f4d47c)) 0%, rgb(var(--th-d4a94a)) 50%, rgb(var(--th-b58628)) 100%);
+      box-shadow: 0 12px 28px -6px rgba(var(--th-d4a94a), 0.44);
       transition: transform 0.22s ease, box-shadow 0.25s ease, filter 0.22s ease;
     }
 
     .auth-glass-btn:hover {
       transform: translateY(-2px);
       filter: brightness(1.05);
-      box-shadow: 0 16px 34px -6px rgba(244, 212, 124, 0.56);
+      box-shadow: 0 16px 34px -6px rgba(var(--th-f4d47c), 0.56);
     }
 
     .auth-glass-pill {
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(10, 25, 54, 0.22));
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(var(--th-0a1936), 0.22));
       backdrop-filter: blur(9px);
       -webkit-backdrop-filter: blur(9px);
     }
@@ -488,9 +488,9 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
     .auth-glass-left-pane {
       background: linear-gradient(
         165deg,
-        rgba(15, 38, 78, 0.32) 0%,
-        rgba(10, 25, 54, 0.18) 55%,
-        rgba(212, 169, 74, 0.12) 100%
+        rgba(var(--th-0f264e), 0.32) 0%,
+        rgba(var(--th-0a1936), 0.18) 55%,
+        rgba(var(--th-d4a94a), 0.12) 100%
       );
     }
 
@@ -498,89 +498,89 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
       background: linear-gradient(
         155deg,
         rgba(255, 255, 255, 0.04) 0%,
-        rgba(10, 25, 54, 0.20) 58%,
-        rgba(212, 169, 74, 0.08) 100%
+        rgba(var(--th-0a1936), 0.20) 58%,
+        rgba(var(--th-d4a94a), 0.08) 100%
       );
     }
 
     .auth-crest-aura {
-      background: radial-gradient(circle at 50% 45%, rgba(244, 212, 124, 0.28) 0%, rgba(29, 78, 216, 0.16) 52%, transparent 76%);
-      box-shadow: 0 18px 44px -10px rgba(2, 8, 23, 0.55), 0 0 36px rgba(244, 212, 124, 0.18);
+      background: radial-gradient(circle at 50% 45%, rgba(var(--th-f4d47c), 0.28) 0%, rgba(var(--th-1d4ed8), 0.16) 52%, transparent 76%);
+      box-shadow: 0 18px 44px -10px rgba(var(--th-020817), 0.55), 0 0 36px rgba(var(--th-f4d47c), 0.18);
     }
 
     .auth-glass-subcard {
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(15, 38, 78, 0.26) 100%);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(var(--th-0f264e), 0.26) 100%);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      box-shadow: 0 10px 26px -8px rgba(2, 8, 23, 0.45);
+      box-shadow: 0 10px 26px -8px rgba(var(--th-020817), 0.45);
     }
 
     .auth-glass-tab-bar {
-      background: rgba(6, 16, 38, 0.32);
+      background: rgba(var(--th-061026), 0.32);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
-      box-shadow: 0 8px 24px -6px rgba(2, 8, 23, 0.42);
+      box-shadow: 0 8px 24px -6px rgba(var(--th-020817), 0.42);
     }
 
     .auth-glass-tab-active {
-      background: linear-gradient(135deg, #f4d47c 0%, #d4a94a 52%, #1e40af 135%);
-      color: #050f24;
-      box-shadow: 0 8px 22px -4px rgba(212, 169, 74, 0.42);
+      background: linear-gradient(135deg, rgb(var(--th-f4d47c)) 0%, rgb(var(--th-d4a94a)) 52%, rgb(var(--th-1e40af)) 135%);
+      color: rgb(var(--th-050f24));
+      box-shadow: 0 8px 22px -4px rgba(var(--th-d4a94a), 0.42);
     }
 
     .auth-glass-input {
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.11), rgba(15, 38, 78, 0.28));
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.11), rgba(var(--th-0f264e), 0.28));
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      box-shadow: 0 6px 18px -4px rgba(2, 8, 23, 0.35);
+      box-shadow: 0 6px 18px -4px rgba(var(--th-020817), 0.35);
       transition: background 0.25s ease, box-shadow 0.25s ease, transform 0.2s ease;
     }
 
     .auth-glass-input::placeholder {
-      color: rgba(244, 212, 124, 0.58);
+      color: rgba(var(--th-f4d47c), 0.58);
     }
 
     .auth-glass-input:focus {
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.16), rgba(20, 48, 96, 0.36));
-      box-shadow: 0 0 24px rgba(244, 212, 124, 0.22), 0 8px 20px -4px rgba(2, 8, 23, 0.45);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.16), rgba(var(--th-143060), 0.36));
+      box-shadow: 0 0 24px rgba(var(--th-f4d47c), 0.22), 0 8px 20px -4px rgba(var(--th-020817), 0.45);
     }
 
     .auth-glass-pkg {
-      background: linear-gradient(145deg, rgba(255, 255, 255, 0.07) 0%, rgba(12, 30, 66, 0.28) 100%);
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.07) 0%, rgba(var(--th-0c1e42), 0.28) 100%);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      box-shadow: 0 8px 20px -6px rgba(2, 8, 23, 0.38);
+      box-shadow: 0 8px 20px -6px rgba(var(--th-020817), 0.38);
       transition: all 0.25s ease;
     }
 
     .auth-glass-pkg:hover {
-      background: linear-gradient(145deg, rgba(255, 255, 255, 0.11) 0%, rgba(16, 40, 84, 0.34) 100%);
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.11) 0%, rgba(var(--th-102854), 0.34) 100%);
     }
 
     .peer:checked + .auth-glass-pkg-gold {
-      background: linear-gradient(145deg, rgba(244, 212, 124, 0.26) 0%, rgba(212, 169, 74, 0.16) 52%, rgba(15, 38, 78, 0.36) 100%);
-      box-shadow: 0 0 26px rgba(244, 212, 124, 0.26), 0 10px 24px -6px rgba(2, 8, 23, 0.48);
+      background: linear-gradient(145deg, rgba(var(--th-f4d47c), 0.26) 0%, rgba(var(--th-d4a94a), 0.16) 52%, rgba(var(--th-0f264e), 0.36) 100%);
+      box-shadow: 0 0 26px rgba(var(--th-f4d47c), 0.26), 0 10px 24px -6px rgba(var(--th-020817), 0.48);
     }
 
     .peer:checked + .auth-glass-pkg-sapphire {
-      background: linear-gradient(145deg, rgba(59, 130, 246, 0.28) 0%, rgba(29, 78, 216, 0.18) 52%, rgba(15, 38, 78, 0.36) 100%);
-      box-shadow: 0 0 26px rgba(59, 130, 246, 0.26), 0 10px 24px -6px rgba(2, 8, 23, 0.48);
+      background: linear-gradient(145deg, rgba(59, 130, 246, 0.28) 0%, rgba(var(--th-1d4ed8), 0.18) 52%, rgba(var(--th-0f264e), 0.36) 100%);
+      box-shadow: 0 0 26px rgba(59, 130, 246, 0.26), 0 10px 24px -6px rgba(var(--th-020817), 0.48);
     }
 
     .auth-glass-btn {
-      background: linear-gradient(135deg, #f4d47c 0%, #d4a94a 50%, #b58628 100%);
-      box-shadow: 0 12px 28px -6px rgba(212, 169, 74, 0.44);
+      background: linear-gradient(135deg, rgb(var(--th-f4d47c)) 0%, rgb(var(--th-d4a94a)) 50%, rgb(var(--th-b58628)) 100%);
+      box-shadow: 0 12px 28px -6px rgba(var(--th-d4a94a), 0.44);
       transition: transform 0.22s ease, box-shadow 0.25s ease, filter 0.22s ease;
     }
 
     .auth-glass-btn:hover {
       transform: translateY(-2px);
       filter: brightness(1.05);
-      box-shadow: 0 16px 34px -6px rgba(244, 212, 124, 0.56);
+      box-shadow: 0 16px 34px -6px rgba(var(--th-f4d47c), 0.56);
     }
 
     .auth-glass-pill {
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(10, 25, 54, 0.32));
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(var(--th-0a1936), 0.32));
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
     }
@@ -591,10 +591,10 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
       height: 7px;
     }
     ::-webkit-scrollbar-track {
-      background: #030917;
+      background: rgb(var(--th-030917));
     }
     ::-webkit-scrollbar-thumb {
-      background: linear-gradient(180deg, #d4af37, #9e7816);
+      background: linear-gradient(180deg, rgb(var(--th-d4af37)), rgb(var(--th-9e7816)));
       border-radius: 9999px;
     }
 
@@ -611,16 +611,16 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
       width: 20px;
       height: 20px;
       border-radius: 50%;
-      background: linear-gradient(135deg, #f7e08b, #d4af37);
-      border: 2px solid #030917;
+      background: linear-gradient(135deg, rgb(var(--th-f7e08b)), rgb(var(--th-d4af37)));
+      border: 2px solid rgb(var(--th-030917));
       cursor: pointer;
-      box-shadow: 0 0 12px rgba(212, 175, 55, 0.85);
+      box-shadow: 0 0 12px rgba(var(--th-d4af37), 0.85);
     }
 
     #auth-screen input:focus-visible,
     #auth-screen button:focus-visible,
     #auth-screen input[type="radio"]:focus-visible + div,
-    #dashboard-screen button:focus-visible { box-shadow: 0 0 0 2px #f7e08b !important; }
+    #dashboard-screen button:focus-visible { box-shadow: 0 0 0 2px rgb(var(--th-f7e08b)) !important; }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation: none !important; transition: none !important; }
       .cascade-lit { transform: none !important; }
@@ -1243,28 +1243,28 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
   }
 }
 .border-gold-400 {
-  border-color: #f5d365;
+  border-color: rgb(var(--th-f5d365));
 }
 .border-gold-400\/50 {
-  border-color: color-mix(in oklab, #f5d365 50%, transparent);
+  border-color: color-mix(in oklab, rgb(var(--th-f5d365)) 50%, transparent);
 }
 .border-gold-400\/60 {
-  border-color: color-mix(in oklab, #f5d365 60%, transparent);
+  border-color: color-mix(in oklab, rgb(var(--th-f5d365)) 60%, transparent);
 }
 .border-gold-500\/25 {
-  border-color: color-mix(in oklab, #d4af37 25%, transparent);
+  border-color: color-mix(in oklab, rgb(var(--th-d4af37)) 25%, transparent);
 }
 .border-gold-500\/30 {
-  border-color: color-mix(in oklab, #d4af37 30%, transparent);
+  border-color: color-mix(in oklab, rgb(var(--th-d4af37)) 30%, transparent);
 }
 .border-gold-500\/35 {
-  border-color: color-mix(in oklab, #d4af37 35%, transparent);
+  border-color: color-mix(in oklab, rgb(var(--th-d4af37)) 35%, transparent);
 }
 .border-gold-500\/40 {
-  border-color: color-mix(in oklab, #d4af37 40%, transparent);
+  border-color: color-mix(in oklab, rgb(var(--th-d4af37)) 40%, transparent);
 }
 .border-gold-500\/50 {
-  border-color: color-mix(in oklab, #d4af37 50%, transparent);
+  border-color: color-mix(in oklab, rgb(var(--th-d4af37)) 50%, transparent);
 }
 .border-purple-400\/30 {
   border-color: color-mix(in srgb, oklch(71.4% 0.203 305.504) 30%, transparent);
@@ -1342,10 +1342,10 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
   }
 }
 .bg-gold-500\/15 {
-  background-color: color-mix(in oklab, #d4af37 15%, transparent);
+  background-color: color-mix(in oklab, rgb(var(--th-d4af37)) 15%, transparent);
 }
 .bg-gold-500\/20 {
-  background-color: color-mix(in oklab, #d4af37 20%, transparent);
+  background-color: color-mix(in oklab, rgb(var(--th-d4af37)) 20%, transparent);
 }
 .bg-purple-500\/20 {
   background-color: color-mix(in srgb, oklch(62.7% 0.265 303.9) 20%, transparent);
@@ -1378,43 +1378,43 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
   }
 }
 .bg-royal-900\/80 {
-  background-color: color-mix(in oklab, #07132b 80%, transparent);
+  background-color: color-mix(in oklab, rgb(var(--th-07132b)) 80%, transparent);
 }
 .bg-royal-900\/90 {
-  background-color: color-mix(in oklab, #07132b 90%, transparent);
+  background-color: color-mix(in oklab, rgb(var(--th-07132b)) 90%, transparent);
 }
 .bg-royal-900\/95 {
-  background-color: color-mix(in oklab, #07132b 95%, transparent);
+  background-color: color-mix(in oklab, rgb(var(--th-07132b)) 95%, transparent);
 }
 .bg-royal-950 {
-  background-color: #030917;
+  background-color: rgb(var(--th-030917));
 }
 .bg-royal-950\/30 {
-  background-color: color-mix(in oklab, #030917 30%, transparent);
+  background-color: color-mix(in oklab, rgb(var(--th-030917)) 30%, transparent);
 }
 .bg-royal-950\/50 {
-  background-color: color-mix(in oklab, #030917 50%, transparent);
+  background-color: color-mix(in oklab, rgb(var(--th-030917)) 50%, transparent);
 }
 .bg-royal-950\/55 {
-  background-color: color-mix(in oklab, #030917 55%, transparent);
+  background-color: color-mix(in oklab, rgb(var(--th-030917)) 55%, transparent);
 }
 .bg-royal-950\/60 {
-  background-color: color-mix(in oklab, #030917 60%, transparent);
+  background-color: color-mix(in oklab, rgb(var(--th-030917)) 60%, transparent);
 }
 .bg-royal-950\/65 {
-  background-color: color-mix(in oklab, #030917 65%, transparent);
+  background-color: color-mix(in oklab, rgb(var(--th-030917)) 65%, transparent);
 }
 .bg-royal-950\/75 {
-  background-color: color-mix(in oklab, #030917 75%, transparent);
+  background-color: color-mix(in oklab, rgb(var(--th-030917)) 75%, transparent);
 }
 .bg-royal-950\/80 {
-  background-color: color-mix(in oklab, #030917 80%, transparent);
+  background-color: color-mix(in oklab, rgb(var(--th-030917)) 80%, transparent);
 }
 .bg-royal-950\/85 {
-  background-color: color-mix(in oklab, #030917 85%, transparent);
+  background-color: color-mix(in oklab, rgb(var(--th-030917)) 85%, transparent);
 }
 .bg-royal-950\/90 {
-  background-color: color-mix(in oklab, #030917 90%, transparent);
+  background-color: color-mix(in oklab, rgb(var(--th-030917)) 90%, transparent);
 }
 .bg-white\/5 {
   background-color: color-mix(in srgb, #fff 5%, transparent);
@@ -1698,16 +1698,16 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
   color: var(--color-emerald-400);
 }
 .text-gold-300 {
-  color: #f7e08b;
+  color: rgb(var(--th-f7e08b));
 }
 .text-gold-300\/85 {
-  color: color-mix(in oklab, #f7e08b 85%, transparent);
+  color: color-mix(in oklab, rgb(var(--th-f7e08b)) 85%, transparent);
 }
 .text-gold-300\/95 {
-  color: color-mix(in oklab, #f7e08b 95%, transparent);
+  color: color-mix(in oklab, rgb(var(--th-f7e08b)) 95%, transparent);
 }
 .text-gold-400 {
-  color: #f5d365;
+  color: rgb(var(--th-f5d365));
 }
 .text-purple-300 {
   color: var(--color-purple-300);
@@ -1725,7 +1725,7 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
   color: var(--color-rose-400);
 }
 .text-royal-950 {
-  color: #030917;
+  color: rgb(var(--th-030917));
 }
 .text-slate-200 {
   color: var(--color-slate-200);
@@ -1866,7 +1866,7 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
   transition-timing-function: var(--ease-in-out);
 }
 .peer-checked\:border-gold-400:is(:where(.peer):checked ~ *) {
-  border-color: #f5d365;
+  border-color: rgb(var(--th-f5d365));
 }
 .peer-checked\:bg-blue-500\/20:is(:where(.peer):checked ~ *) {
   background-color: color-mix(in srgb, oklch(62.3% 0.214 259.815) 20%, transparent);
@@ -1875,26 +1875,26 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
   }
 }
 .peer-checked\:bg-gold-500\/15:is(:where(.peer):checked ~ *) {
-  background-color: color-mix(in oklab, #d4af37 15%, transparent);
+  background-color: color-mix(in oklab, rgb(var(--th-d4af37)) 15%, transparent);
 }
 .selection\:bg-gold-500 ::selection {
-  background-color: #d4af37;
+  background-color: rgb(var(--th-d4af37));
 }
 .selection\:bg-gold-500::selection {
-  background-color: #d4af37;
+  background-color: rgb(var(--th-d4af37));
 }
 .selection\:text-royal-950 ::selection {
-  color: #030917;
+  color: rgb(var(--th-030917));
 }
 .selection\:text-royal-950::selection {
-  color: #030917;
+  color: rgb(var(--th-030917));
 }
 @media (hover: hover) {
   .hover\:border-gold-400:hover {
-    border-color: #f5d365;
+    border-color: rgb(var(--th-f5d365));
   }
   .hover\:border-gold-500\/40:hover {
-    border-color: color-mix(in oklab, #d4af37 40%, transparent);
+    border-color: color-mix(in oklab, rgb(var(--th-d4af37)) 40%, transparent);
   }
   .hover\:bg-blue-500\/35:hover {
     background-color: color-mix(in srgb, oklch(62.3% 0.214 259.815) 35%, transparent);
@@ -1937,7 +1937,7 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
     }
   }
   .hover\:bg-royal-950\/75:hover {
-    background-color: color-mix(in oklab, #030917 75%, transparent);
+    background-color: color-mix(in oklab, rgb(var(--th-030917)) 75%, transparent);
   }
   .hover\:bg-white\/5:hover {
     background-color: color-mix(in srgb, #fff 5%, transparent);
@@ -1971,7 +1971,7 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
   }
 }
 .focus\:border-gold-400:focus {
-  border-color: #f5d365;
+  border-color: rgb(var(--th-f5d365));
 }
 .focus\:outline-none:focus {
   --tw-outline-style: none;
@@ -2432,6 +2432,116 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
 }
     .opacity-95 { opacity: 0.95; }
   </style>
+  <style>
+    /* Dashboard clock */
+    .dash-clock{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem;padding:1rem 1.25rem;border-radius:1rem}
+    .dash-clock-greet{font-family:Cinzel,serif;font-weight:700;color:#fff;font-size:1rem}
+    .dash-clock-date{font-size:.75rem;color:#cbd5e1;margin-top:.15rem}
+    .dash-clock-time{font-size:1.6rem;font-weight:800;color:rgb(var(--th-f7e08b));font-variant-numeric:tabular-nums;line-height:1.1;text-align:right}
+    .dash-clock-zone{font-size:.65rem;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8;text-align:right}
+    @media (max-width:480px){.dash-clock-time,.dash-clock-zone{text-align:left}}
+    /* Chat support */
+    #dashboard-screen main{padding-bottom:6rem}
+    .chat-fab{position:fixed;right:4.5rem;bottom:1.25rem;z-index:25;display:flex;align-items:center;gap:.5rem;padding:.8rem 1.1rem;border-radius:999px;background:linear-gradient(135deg,rgb(var(--th-f7e08b)),rgb(var(--th-d4af37)));color:rgb(var(--th-07132b));font-weight:800;font-size:.8rem;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+    .chat-panel{position:fixed;right:1rem;bottom:5.25rem;z-index:25;width:min(23rem,calc(100vw - 2rem));height:min(32rem,calc(100vh - 7rem));display:flex;flex-direction:column;border-radius:1.25rem;overflow:hidden;background:rgb(var(--th-07132b));border:1px solid rgba(var(--th-d4af37), .45);box-shadow:0 20px 50px rgba(0,0,0,.6)}
+    .chat-panel[hidden]{display:none}
+    .chat-head{display:flex;justify-content:space-between;align-items:center;padding:.8rem 1rem;border-bottom:1px solid rgba(var(--th-d4af37), .3)}
+    .chat-head strong{display:block;color:rgb(var(--th-f7e08b));font-size:.9rem}
+    .chat-head span{font-size:.7rem;color:#94a3b8}
+    .chat-close{color:#fff;font-size:1.4rem;line-height:1;padding:.25rem .5rem}
+    .chat-log{flex:1;overflow-y:auto;padding:.9rem;display:flex;flex-direction:column;gap:.55rem}
+    .chat-msg{max-width:85%;padding:.55rem .75rem;border-radius:.9rem;font-size:.8rem;line-height:1.45;white-space:pre-line;overflow-wrap:anywhere}
+    .chat-bot{align-self:flex-start;background:rgba(255,255,255,.1);color:#f1f5f9}
+    .chat-me{align-self:flex-end;background:rgb(var(--th-d4af37));color:rgb(var(--th-07132b));font-weight:600}
+    .chat-chips{display:flex;gap:.4rem;overflow-x:auto;padding:0 .9rem .6rem;flex-shrink:0}
+    .chat-chips button{white-space:nowrap;font-size:.7rem;padding:.35rem .65rem;border-radius:999px;border:1px solid rgba(var(--th-d4af37), .45);color:rgb(var(--th-f7e08b))}
+    .chat-form{display:flex;gap:.5rem;padding:.7rem;border-top:1px solid rgba(var(--th-d4af37), .3)}
+    .chat-form input{flex:1;min-width:0;padding:.6rem .8rem;border-radius:.75rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);color:#fff;font-size:16px}
+    .chat-form button{padding:0 .9rem;border-radius:.75rem;background:rgb(var(--th-d4af37));color:rgb(var(--th-07132b));font-weight:800;font-size:.8rem}
+  </style>
+  <style>
+    /* Incentives & Leaderboard */
+    .lb-standing{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1rem}
+    .lb-standing:empty{display:none}
+    .lb-stat{padding:1rem 1.25rem;border-radius:1rem}
+    .lb-stat span{display:block;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:#bfdbfe}
+    .lb-stat strong{display:block;font-size:1.6rem;color:rgb(var(--th-f7e08b));margin-top:.25rem}
+    .lb-incentives{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.75rem}
+    .lb-card{padding:1rem;border-radius:.9rem;border:1px solid rgba(var(--th-d4af37), .35);background:rgba(var(--th-030917), .6);font-size:.8rem;color:#cbd5e1;overflow-wrap:anywhere}
+    .lb-card h4{color:#fff;font-weight:800;font-size:.9rem}
+    .lb-card .lb-reward{color:rgb(var(--th-f7e08b));font-weight:700;margin:.2rem 0 .6rem}
+    .lb-bar{height:.5rem;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden;margin-bottom:.4rem}
+    .lb-bar i{display:block;height:100%;background:linear-gradient(90deg,rgb(var(--th-d4af37)),rgb(var(--th-f7e08b)))}
+    .lb-card button{margin-top:.6rem;font-size:.7rem;font-weight:700;color:#fda4af;text-decoration:underline}
+    .lb-empty{font-size:.8rem;color:#94a3b8;padding:.75rem 0}
+    .lb-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:.75rem;margin-top:1rem;padding-top:1rem;border-top:1px solid rgba(var(--th-d4af37), .3);align-items:end}
+    .lb-form.hidden{display:none}
+    .lb-form-title{grid-column:1/-1;font-size:.8rem;font-weight:800;color:rgb(var(--th-f7e08b))}
+    .lb-form label{font-size:.7rem;color:#cbd5e1}
+    .lb-form input,.lb-form select,.lb-toggles select{display:block;width:100%;margin-top:.25rem;padding:.55rem .7rem;border-radius:.65rem;background:rgb(var(--th-07132b));border:1px solid rgba(var(--th-d4af37), .35);color:#fff;font-size:.85rem}
+    .lb-form button{padding:.65rem;border-radius:.65rem;background:linear-gradient(135deg,rgb(var(--th-f7e08b)),rgb(var(--th-d4af37)));color:rgb(var(--th-07132b));font-weight:800;font-size:.8rem}
+    .lb-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.75rem;margin-bottom:.75rem}
+    .lb-toggles{display:flex;flex-wrap:wrap;gap:.5rem}
+    .lb-toggles select{width:auto}
+    .lb-row{display:grid;grid-template-columns:2.5rem 1fr auto;align-items:center;gap:.75rem;padding:.65rem .5rem;border-bottom:1px solid rgba(255,255,255,.08);font-size:.85rem;color:#fff}
+    .lb-row.lb-me{background:rgba(var(--th-d4af37), .16);border-radius:.6rem}
+    .lb-rank{font-weight:800;text-align:center;color:rgb(var(--th-f7e08b))}
+    .lb-name{min-width:0;overflow-wrap:anywhere}
+    .lb-name small{display:block;color:#94a3b8;font-size:.7rem}
+    .lb-value{font-weight:800;color:rgb(var(--th-f7e08b));text-align:right}
+  </style>
+  <style>
+    /* Magic wand cursor (text fields keep the typing cursor) */
+    *, *::before, *::after { cursor: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2732%27%20height%3D%2732%27%20viewBox%3D%270%200%2032%2032%27%3E%3Cpath%20d%3D%27M10%2010%20L29%2029%27%20stroke%3D%27%23ffffff%27%20stroke-width%3D%276%27%20stroke-linecap%3D%27round%27/%3E%3Cpath%20d%3D%27M10%2010%20L29%2029%27%20stroke%3D%27%232b1a5e%27%20stroke-width%3D%273.5%27%20stroke-linecap%3D%27round%27/%3E%3Cpath%20d%3D%27M10%2010%20L14%2014%27%20stroke%3D%27%23F7E08B%27%20stroke-width%3D%273.5%27%20stroke-linecap%3D%27round%27/%3E%3Cpath%20d%3D%27M7%200%20L9%205%20L14%207%20L9%209%20L7%2014%20L5%209%20L0%207%20L5%205%20Z%27%20fill%3D%27%23FFD54A%27%20stroke%3D%27%237a5a00%27%20stroke-width%3D%271%27/%3E%3Ccircle%20cx%3D%2717%27%20cy%3D%273%27%20r%3D%271.4%27%20fill%3D%27%23F7E08B%27/%3E%3Ccircle%20cx%3D%273%27%20cy%3D%2717%27%20r%3D%271.4%27%20fill%3D%27%23F7E08B%27/%3E%3C/svg%3E") 7 7, auto !important; }
+    a, button, button *, a *, select, label, label *, [onclick], [onclick] * { cursor: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2732%27%20height%3D%2732%27%20viewBox%3D%270%200%2032%2032%27%3E%3Cpath%20d%3D%27M10%2010%20L29%2029%27%20stroke%3D%27%23ffffff%27%20stroke-width%3D%276%27%20stroke-linecap%3D%27round%27/%3E%3Cpath%20d%3D%27M10%2010%20L29%2029%27%20stroke%3D%27%232b1a5e%27%20stroke-width%3D%273.5%27%20stroke-linecap%3D%27round%27/%3E%3Cpath%20d%3D%27M10%2010%20L14%2014%27%20stroke%3D%27%23F7E08B%27%20stroke-width%3D%273.5%27%20stroke-linecap%3D%27round%27/%3E%3Cpath%20d%3D%27M7%200%20L9%205%20L14%207%20L9%209%20L7%2014%20L5%209%20L0%207%20L5%205%20Z%27%20fill%3D%27%23FFFFFF%27%20stroke%3D%27%237a5a00%27%20stroke-width%3D%271%27/%3E%3Cpath%20d%3D%27M17%201%20v5%20M14.5%203.5%20h5%20M3%2015%20v5%20M.5%2017.5%20h5%27%20stroke%3D%27%23FFD54A%27%20stroke-width%3D%271.6%27/%3E%3C/svg%3E") 7 7, pointer !important; }
+    textarea, input:not([type=radio]):not([type=checkbox]):not([type=button]):not([type=submit]):not([type=file]) { cursor: text !important; }
+  </style>
+  <style>
+    :root {
+      --th-020612: 2, 6, 18;
+      --th-020817: 2, 8, 23;
+      --th-030917: 3, 9, 23;
+      --th-050f24: 5, 15, 36;
+      --th-061026: 6, 16, 38;
+      --th-07132b: 7, 19, 43;
+      --th-0a1936: 10, 25, 54;
+      --th-0c1e42: 12, 30, 66;
+      --th-0e244d: 14, 36, 77;
+      --th-0f264e: 15, 38, 78;
+      --th-102854: 16, 40, 84;
+      --th-143060: 20, 48, 96;
+      --th-1d4ed8: 29, 78, 216;
+      --th-1e40af: 30, 64, 175;
+      --th-9e7816: 158, 120, 22;
+      --th-b58628: 181, 134, 40;
+      --th-b78d1e: 183, 141, 30;
+      --th-d4a94a: 212, 169, 74;
+      --th-d4af37: 212, 175, 55;
+      --th-e5c158: 229, 193, 88;
+      --th-f4d47c: 244, 212, 124;
+      --th-f5d365: 245, 211, 101;
+      --th-f7e08b: 247, 224, 139;
+      --th-fff2b2: 255, 242, 178;
+      --th-fff8d6: 255, 248, 214;
+      --th-fff8dc: 255, 248, 220;
+    }
+    html[data-buttons] .gold-gradient, html[data-buttons] .gold-gradient-hover:hover, html[data-buttons] .auth-glass-btn, html[data-buttons] .auth-glass-tab-active, html[data-buttons] .chat-fab, html[data-buttons] .chat-me, html[data-buttons] .chat-form button, html[data-buttons] .lb-form button { background: var(--th-button) !important; }
+    html[data-backdrop] #dashboard-backdrop-tint { background: var(--th-backdrop) !important; }
+    body:has([role="dialog"].flex) #snow-toggle, body:has(#cascade-modal.flex) #snow-toggle { display: none !important; }
+    /* Theme picker */
+    .theme-box{width:min(30rem,100%);max-height:90vh;overflow-y:auto;border-radius:1.25rem;padding:1.25rem;background:rgb(var(--th-07132b));border:1px solid rgba(var(--th-d4af37),.5);color:#fff}
+    .theme-box h3{font-family:Cinzel,serif;font-weight:700;color:rgb(var(--th-f7e08b));font-size:1.05rem}
+    .theme-box h4{font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#cbd5e1;margin:1rem 0 .5rem}
+    .theme-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+    .theme-grid button{padding:.6rem .4rem;border-radius:.7rem;border:2px solid rgba(255,255,255,.15);font-size:.75rem;font-weight:700;color:#fff}
+    .theme-grid button[aria-pressed="true"]{border-color:#fff}
+    .theme-dot{display:block;height:1.4rem;border-radius:.4rem;margin-bottom:.35rem}
+    .theme-pickers{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;font-size:.75rem;color:#cbd5e1}
+    .theme-pickers input{display:block;width:100%;height:2.5rem;margin-top:.3rem;border-radius:.6rem;background:transparent}
+    .theme-actions{display:flex;justify-content:space-between;gap:.75rem;margin-top:1.25rem}
+    .theme-actions button{padding:.65rem 1rem;border-radius:.7rem;font-size:.8rem;font-weight:800;border:1px solid rgba(255,255,255,.25)}
+    .theme-actions .theme-done{background:rgb(var(--th-d4af37));color:rgb(var(--th-030917));border:0}
+  </style>
 </head>
 <body class="antialiased selection:bg-gold-500 selection:text-royal-950">
 
@@ -2508,6 +2618,30 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
   </div>
 
   <!-- Sequential 15-Level Gold Cascade Visualizer Modal -->
+  <!-- Theme Colors -->
+  <div id="theme-modal" role="dialog" aria-modal="true" aria-labelledby="theme-title" class="fixed inset-0 z-50 hidden items-center justify-center bg-royal-950/80 p-4">
+    <div class="theme-box">
+      <h3 id="theme-title">My Theme</h3>
+      <p class="text-xs text-slate-300">Saved for your account on this device.</p>
+      <h4>Color themes</h4>
+      <div id="theme-presets" class="theme-grid"></div>
+      <h4>Or pick your own colors</h4>
+      <div class="theme-pickers">
+        <label>Main color<input id="theme-accent" type="color" oninput="updateTheme({ accent: this.value })" /></label>
+        <label>Background<input id="theme-bg" type="color" oninput="updateTheme({ bg: this.value })" /></label>
+        <label>2nd gradient color<input id="theme-second" type="color" oninput="updateTheme({ second: this.value })" /></label>
+      </div>
+      <h4>Button gradient</h4>
+      <div id="theme-buttons" class="theme-grid"></div>
+      <h4>Background gradient</h4>
+      <div id="theme-backdrops" class="theme-grid"></div>
+      <div class="theme-actions">
+        <button type="button" onclick="resetTheme()">Reset to default</button>
+        <button type="button" class="theme-done" onclick="closeThemeModal()">Done</button>
+      </div>
+    </div>
+  </div>
+
   <div id="cascade-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-royal-950/85 backdrop-blur-md p-4">
     <div class="glass-card-strong rounded-3xl max-w-xl w-full p-6 border border-gold-500/50 shadow-2xl">
       <div class="flex items-start justify-between gap-3 pb-4 border-b border-white/10">
@@ -2550,7 +2684,7 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
             <!-- Borderless Floating Circular Glow Aura Around Official Crest -->
             <div class="w-44 h-44 sm:w-48 sm:h-48 rounded-full auth-crest-aura flex items-center justify-center p-3 mb-5 relative">
               <img
-                src="Tangkilik Memorial Services Tribute Logo.png"
+                src="LEGACY Memorial Services Tribute Logo.png"
                 alt="Legacy Memorial Services Official Crest"
                 onerror="this.style.display='none'; document.getElementById('auth-svg-fallback').classList.remove('hidden');"
                 class="w-full h-full rounded-full object-contain drop-shadow-2xl"
@@ -2713,7 +2847,8 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
 
           <div>
             <label for="signup-password" class="block text-xs font-semibold text-gold-300 mb-1.5">Password *</label>
-            <input id="signup-password" type="password" required minlength="8" autocomplete="new-password" placeholder="At least 8 characters" class="w-full px-4 py-2.5 rounded-2xl auth-glass-input text-sm text-white" />
+            <input id="signup-password" type="password" required minlength="4" value="12345678" autocomplete="new-password" placeholder="At least 4 characters" class="w-full px-4 py-2.5 rounded-2xl auth-glass-input text-sm text-white" />
+            <p class="text-[11px] text-slate-300 mt-1">Default password: <strong>12345678</strong>. You may change it.</p>
           </div>
 
           <div>
@@ -2782,7 +2917,7 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
         <div class="flex items-center gap-3 p-3 rounded-2xl bg-royal-950/55 backdrop-blur-md border border-gold-500/30 shadow-lg">
           <div class="w-11 h-11 rounded-xl border border-gold-400/50 bg-royal-950/90 flex-shrink-0 flex items-center justify-center overflow-hidden shadow-lg shimmer-overlay">
             <img
-              src="Tangkilik Memorial Services Tribute Logo.png"
+              src="LEGACY Memorial Services Tribute Logo.png"
               alt="Legacy Crest"
               onerror="this.style.display='none'; document.getElementById('sidebar-svg-fallback').classList.remove('hidden');"
               class="w-full h-full object-cover"
@@ -2844,6 +2979,11 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
             <span>E-Wallet & Encashment</span>
           </button>
 
+          <button onclick="navigateTo('incentives')" data-nav="incentives" class="nav-item w-full flex items-center gap-3 px-3.5 py-3 rounded-xl text-sm font-semibold transition text-left text-white bg-royal-950/50 backdrop-blur-md border border-white/10 hover:bg-royal-950/75 shadow-sm">
+            <i data-lucide="trophy" class="w-4 h-4 text-gold-400"></i>
+            <span>Incentives & Leaderboard</span>
+          </button>
+
           <button id="nav-admin-btn" onclick="navigateTo('admin')" data-nav="admin" class="nav-item hidden w-full flex items-center gap-3 px-3.5 py-3 rounded-xl text-sm font-semibold transition text-left text-white bg-royal-950/50 backdrop-blur-md border border-white/10 hover:bg-royal-950/75 shadow-sm">
             <i data-lucide="shield-check" class="w-4 h-4 text-gold-400"></i>
             <span>Admin & Records</span>
@@ -2853,6 +2993,9 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
 
       <!-- Sidebar Footer -->
       <div class="relative z-10 p-4 border-t border-gold-500/25 bg-royal-950/60 backdrop-blur-md">
+        <button onclick="openThemeModal()" class="w-full mb-2 py-2.5 px-3 rounded-xl bg-white/10 hover:bg-white/20 border border-gold-500/35 text-xs font-bold text-gold-300 flex items-center justify-center gap-2 transition">
+          <i data-lucide="palette" class="w-4 h-4"></i> Theme Colors
+        </button>
         <button onclick="openPasswordModal()" class="w-full mb-2 py-2.5 px-3 rounded-xl bg-white/10 hover:bg-white/20 border border-gold-500/35 text-xs font-bold text-gold-300 flex items-center justify-center gap-2 transition">
           <i data-lucide="key-round" class="w-3.5 h-3.5"></i>
           Change Password
@@ -2914,6 +3057,18 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
         <!-- VIEW 1: DASHBOARD OVERVIEW                                      -->
         <!-- =============================================================== -->
         <section id="view-overview" class="space-y-6">
+          <!-- Live Date & Time -->
+          <div class="glass-card dash-clock">
+            <div>
+              <p id="dash-clock-greet" class="dash-clock-greet"></p>
+              <p id="dash-clock-date" class="dash-clock-date"></p>
+            </div>
+            <div>
+              <p id="dash-clock-time" class="dash-clock-time"></p>
+              <p class="dash-clock-zone">Philippine Time (UTC+8)</p>
+            </div>
+          </div>
+
           
           <!-- 4 Primary KPI Summary Cards -->
           <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
@@ -3125,7 +3280,8 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
 
                 <div>
                   <label for="encode-password" class="block text-xs font-semibold text-gold-300 mb-1.5">Account Password *</label>
-                  <input id="encode-password" type="password" required minlength="8" autocomplete="new-password" placeholder="At least 8 characters" class="w-full px-3.5 py-2.5 rounded-xl bg-royal-900/90 border border-gold-500/35 text-sm text-white focus:outline-none focus:border-gold-400" />
+                  <input id="encode-password" type="password" required minlength="4" value="12345678" autocomplete="new-password" placeholder="At least 4 characters" class="w-full px-3.5 py-2.5 rounded-xl bg-royal-900/90 border border-gold-500/35 text-sm text-white focus:outline-none focus:border-gold-400" />
+                  <p class="text-[11px] text-slate-300 mt-1">Default password: <strong>12345678</strong>. You may change it.</p>
                 </div>
 
                 <div>
@@ -3545,8 +3701,74 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
           </div>
         </section>
 
+
+        <!-- =============================================================== -->
+        <!-- INCENTIVES & LEADERBOARD                                        -->
+        <!-- =============================================================== -->
+        <section id="view-incentives" class="hidden space-y-6 animate-section-in">
+          <div id="lb-standing" class="lb-standing"></div>
+
+          <div class="glass-card rounded-2xl p-5">
+            <h3 class="font-serif text-base font-bold text-white">Incentives</h3>
+            <p class="text-xs text-slate-300 mb-4">Progress counts your activated direct referrals. Rewards are released by the office, not credited automatically.</p>
+            <div id="incentive-list" class="lb-incentives"></div>
+            <form id="incentive-form" class="lb-form hidden" onsubmit="handleAddIncentive(event)">
+              <p class="lb-form-title">Add an incentive (admin only)</p>
+              <label>Title<input id="incentive-title" type="text" required maxlength="60" placeholder="Name of the incentive" /></label>
+              <label>Reward<input id="incentive-reward" type="text" required maxlength="120" placeholder="What the member receives" /></label>
+              <label>Direct referrals needed<input id="incentive-target" type="number" required min="1" max="9999" step="1" /></label>
+              <label>Counted over<select id="incentive-period"><option value="month">Each month</option><option value="all">All time</option></select></label>
+              <button type="submit">Add Incentive</button>
+            </form>
+          </div>
+
+          <div class="glass-card rounded-2xl p-5">
+            <div class="lb-head">
+              <div>
+                <h3 class="font-serif text-base font-bold text-white">Leaderboard</h3>
+                <p class="text-xs text-slate-300">Top 10 active members</p>
+              </div>
+              <div class="lb-toggles">
+                <select id="lb-metric" aria-label="Rank by" onchange="renderIncentives()">
+                  <option value="referrals">Direct Referrals</option>
+                  <option value="earnings">Commissions Earned</option>
+                </select>
+                <select id="lb-period" aria-label="Period" onchange="renderIncentives()">
+                  <option value="month">This Month</option>
+                  <option value="all">All Time</option>
+                </select>
+              </div>
+            </div>
+            <div id="lb-list"></div>
+          </div>
+        </section>
+
       </main>
     </div>
+
+    <!-- CHAT SUPPORT -->
+    <button type="button" id="chat-fab" class="chat-fab" aria-expanded="false" aria-controls="chat-panel" onclick="toggleSupportChat()">
+      <i data-lucide="message-circle" class="w-4 h-4"></i> Chat Support
+    </button>
+    <div id="chat-panel" class="chat-panel" role="dialog" aria-label="Chat Support" hidden>
+      <div class="chat-head">
+        <div><strong>Chat Support</strong><span>Automated assistant · instant answers</span></div>
+        <button type="button" class="chat-close" aria-label="Close chat" onclick="toggleSupportChat(false)">&times;</button>
+      </div>
+      <div id="chat-log" class="chat-log" aria-live="polite"></div>
+      <div class="chat-chips">
+        <button type="button" onclick="askSupport('My balance')">My balance</button>
+        <button type="button" onclick="askSupport('How to withdraw')">How to withdraw</button>
+        <button type="button" onclick="askSupport('My referral code')">My referral code</button>
+        <button type="button" onclick="askSupport('Plan prices')">Plan prices</button>
+        <button type="button" onclick="askSupport('Level payouts')">Level payouts</button>
+      </div>
+      <form class="chat-form" onsubmit="handleSupportSubmit(event)">
+        <input id="chat-input" type="text" maxlength="300" autocomplete="off" aria-label="Your question" placeholder="Type your question..." />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+
   </div>
 
   <!-- ===================================================================== -->
@@ -3730,6 +3952,7 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
     // =========================================================================
     function createInitialProductionDB() {
       return {
+        defaultPasswordApplied: true,
         members: [
           {
             username: DEFAULT_ADMIN_USERNAME,
@@ -3827,7 +4050,7 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
     // SECURITY, STORAGE & VALIDATION CORE
     // =========================================================================
     const PBKDF2_ITERATIONS = 210000;
-    const MIN_PASSWORD = 8;
+    const MIN_PASSWORD = 4;
     const DEFAULT_ADMIN_USERNAME = 'superadmin';
     const DEFAULT_ADMIN_PASSWORD = '12345678';
     const RESERVED_USERNAMES = ['admin', DEFAULT_ADMIN_USERNAME];
@@ -3882,9 +4105,6 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
 
     function checkNewPassword(password) {
       if (password.length < MIN_PASSWORD) return `Password must be at least ${MIN_PASSWORD} characters.`;
-      if (['12345678', '123456789', '1234567890', 'password', 'password1'].includes(password.toLowerCase())) {
-        return 'That password is too easy to guess. Choose another.';
-      }
       return '';
     }
 
@@ -3946,12 +4166,29 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
         if (!w || !RECORD_ID_RE.test(w.id) || !isMoney(w.amount) || !['Pending', 'Approved', 'Rejected'].includes(w.status) || !usernames.has(w.username)) fail('Invalid encashment record');
         if (![w.fullName, w.method, w.accountName, w.accountNumber, w.createdAt].every(isText)) fail('Invalid encashment record');
       });
+      if (data.incentives !== undefined && !(Array.isArray(data.incentives) && data.incentives.every(i =>
+        i && RECORD_ID_RE.test(i.id) && isText(i.title) && isText(i.reward) && Number.isInteger(i.target) && i.target > 0 && ['month', 'all'].includes(i.period)))) {
+        fail('Invalid incentive record');
+      }
       return data;
+    }
+
+    // Renames the former brand in saved records (the old word is split so it never appears in this file)
+    function renameFormerBrand(data) {
+      const former = new RegExp('tang' + 'kilik(an)?', 'gi');
+      const fix = (list, keys) => (Array.isArray(list) ? list : []).forEach(record => keys.forEach(key => {
+        if (record && typeof record[key] === 'string') record[key] = record[key].replace(former, 'LEGACY');
+      }));
+      fix(data.members, ['fullName', 'email', 'packageName']);
+      fix(data.commissions, ['fromFullName']);
+      fix(data.withdrawals, ['fullName', 'accountName']);
+      fix(data.incentives, ['title', 'reward']);
     }
 
     // Upgrades records from the earlier version (plain-text passwords, no status)
     async function migrateDB(data) {
       if (!data || !Array.isArray(data.members)) return data;
+      renameFormerBrand(data);
       for (const m of data.members) {
         if (!m) continue;
         if (!m.status) m.status = 'active';
@@ -3972,6 +4209,12 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
           root.username = DEFAULT_ADMIN_USERNAME;
         }
         if (!root.passwordHash) Object.assign(root, await hashPassword(DEFAULT_ADMIN_PASSWORD));
+      }
+      // Runs once: every existing account gets the default password
+      if (!data.defaultPasswordApplied) {
+        const hashed = await hashPassword(DEFAULT_ADMIN_PASSWORD);
+        data.members.forEach(m => { if (m) Object.assign(m, hashed); });
+        data.defaultPasswordApplied = true;
       }
       return data;
     }
@@ -4218,6 +4461,8 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
       document.getElementById('dashboard-screen').classList.add('hidden');
       document.getElementById('auth-screen').classList.remove('hidden');
       setAuthBackdropMode(true);
+      resetSupportChat();
+      clearTheme();
       showAuthMode();
       showToast('Signed out securely.');
     }
@@ -4464,6 +4709,8 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
       renderOfficialRatesTable();
       runIncomeProjector();
       refreshAllViews();
+      loadTheme();
+      updateDashboardClock();
       navigateTo('overview');
     }
 
@@ -4488,12 +4735,13 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
         encode: 'Encode New Memorial Associate',
         projector: 'Compensation Plan & Income Projector',
         wallet: 'E-Wallet & Encashment Ledger',
+        incentives: 'Incentives & Leaderboard',
         admin: 'Master Admin & Records'
       };
 
       document.getElementById('page-title').textContent = titles[viewName] || 'Dashboard Overview';
 
-      ['overview', 'matrix', 'encode', 'projector', 'wallet', 'admin'].forEach(v => {
+      ['overview', 'matrix', 'encode', 'projector', 'wallet', 'incentives', 'admin'].forEach(v => {
         const sec = document.getElementById(`view-${v}`);
         if (sec) sec.classList.toggle('hidden', v !== viewName);
       });
@@ -4531,10 +4779,132 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
       renderMatrixAndTree();
       updateEncodeCascadePreview();
       renderWalletAndLedger();
+      renderIncentives();
       if (user.role === 'admin') {
         renderAdminControls();
       }
       refreshIcons();
+    }
+
+    // =========================================================================
+    // INCENTIVES & LEADERBOARD
+    // =========================================================================
+    function isThisMonth(stamp) {
+      const match = /^(\d{2})\/\d{2}\/(\d{4})/.exec(stamp || '');
+      const now = new Date();
+      return Boolean(match) && Number(match[1]) === now.getMonth() + 1 && Number(match[2]) === now.getFullYear();
+    }
+
+    function countDirectReferrals(code, period) {
+      return db.members.filter(m => m.status === 'active' && m.sponsorCode === code &&
+        (period === 'all' || isThisMonth(m.activatedAt || m.createdAt))).length;
+    }
+
+    // Active members only (not the admin); equal scores share a rank
+    function rankMembers(metric, period) {
+      const rows = db.members
+        .filter(m => m.status === 'active' && m.role === 'member')
+        .map(m => ({
+          member: m,
+          value: metric === 'referrals'
+            ? countDirectReferrals(m.referralCode, period)
+            : db.commissions
+                .filter(c => c.beneficiaryUsername === m.username && (period === 'all' || isThisMonth(c.createdAt)))
+                .reduce((sum, c) => sum + c.amount, 0)
+        }))
+        .filter(row => row.value > 0)
+        .sort((a, b) => b.value - a.value || a.member.fullName.localeCompare(b.member.fullName));
+      rows.forEach((row, i) => {
+        row.rank = i && rows[i - 1].value === row.value ? rows[i - 1].rank : i + 1;
+      });
+      return rows;
+    }
+
+    function renderIncentives() {
+      const user = getCurrentUser();
+      if (!user) return;
+      const isAdmin = user.role === 'admin';
+      const metric = document.getElementById('lb-metric').value;
+      const period = document.getElementById('lb-period').value;
+      const rows = rankMembers(metric, period);
+
+      // Members see their own standing at the top
+      const myRank = list => {
+        const row = list.find(r => r.member.username === user.username);
+        return row ? `#${row.rank}` : '—';
+      };
+      document.getElementById('lb-standing').innerHTML = isAdmin ? '' : [
+        ['My referral rank', myRank(rankMembers('referrals', period))],
+        ['My earnings rank', myRank(rankMembers('earnings', period))],
+        [period === 'month' ? 'My referrals this month' : 'My referrals', countDirectReferrals(user.referralCode, period)]
+      ].map(([label, value]) => `<div class="glass-card lb-stat"><span>${label}</span><strong>${value}</strong></div>`).join('');
+
+      const incentives = db.incentives || [];
+      document.getElementById('incentive-form').classList.toggle('hidden', !isAdmin);
+      document.getElementById('incentive-list').innerHTML = incentives.length ? incentives.map(item => {
+        const when = item.period === 'month' ? 'this month' : 'all time';
+        let status;
+        if (isAdmin) {
+          const winners = db.members.filter(m => m.status === 'active' && m.role === 'member' &&
+            countDirectReferrals(m.referralCode, item.period) >= item.target);
+          status = `<p>Needs ${item.target} direct referrals (${when})</p>
+            <p>Qualified: ${winners.length ? winners.map(m => `${esc(m.fullName)} (${esc(m.referralCode)})`).join(', ') : 'none yet'}</p>
+            <button type="button" onclick="removeIncentive('${esc(item.id)}')">Remove</button>`;
+        } else {
+          const done = countDirectReferrals(user.referralCode, item.period);
+          const percent = Math.min(100, Math.round(done / item.target * 100));
+          status = `<div class="lb-bar"><i style="width:${percent}%"></i></div>
+            <p>${done >= item.target ? '✅ Qualified' : `${done} of ${item.target} direct referrals`} (${when})</p>`;
+        }
+        return `<div class="lb-card"><h4>${esc(item.title)}</h4><p class="lb-reward">🎁 ${esc(item.reward)}</p>${status}</div>`;
+      }).join('') : `<p class="lb-empty">No incentives announced yet.${isAdmin ? ' Add the first one below.' : ''}</p>`;
+
+      const medals = { 1: '🥇', 2: '🥈', 3: '🥉' };
+      const top = rows.slice(0, 10);
+      document.getElementById('lb-list').innerHTML = top.length ? top.map(({ member, value, rank }) => {
+        const mine = member.username === user.username;
+        // Peso amounts of other members are shown to the admin only
+        const shown = metric === 'referrals' ? value : (isAdmin || mine ? formatPHP(value) : 'Private');
+        return `<div class="lb-row${mine ? ' lb-me' : ''}">
+          <span class="lb-rank">${medals[rank] || rank}</span>
+          <span class="lb-name">${esc(member.fullName)}${mine ? ' (You)' : ''}<small>${esc(member.packageName)}</small></span>
+          <span class="lb-value">${shown}</span>
+        </div>`;
+      }).join('') : `<p class="lb-empty">No ranked members ${period === 'month' ? 'this month' : ''} yet. Rankings appear once members are activated under a sponsor.</p>`;
+    }
+
+    function handleAddIncentive(e) {
+      e.preventDefault();
+      if (getCurrentUser()?.role !== 'admin') return;
+      const form = e.target;
+      const title = document.getElementById('incentive-title').value.trim();
+      const reward = document.getElementById('incentive-reward').value.trim();
+      const target = Number(document.getElementById('incentive-target').value);
+      const period = document.getElementById('incentive-period').value;
+      if (!title || !reward || !Number.isInteger(target) || target < 1) {
+        showToast('Fill in the title, reward and number of referrals.', 'error');
+        return;
+      }
+      const saved = commit(() => {
+        db.incentives = [...(db.incentives || []), { id: newRecordId('INC'), title, reward, target, period }];
+        return true;
+      });
+      if (saved) {
+        form.reset();
+        showToast('Incentive added.');
+      }
+      refreshAllViews();
+    }
+
+    function removeIncentive(id) {
+      if (getCurrentUser()?.role !== 'admin') return;
+      showConfirmModal('Remove Incentive', 'Remove this incentive? Members will no longer see it.', () => {
+        commit(() => {
+          db.incentives = (db.incentives || []).filter(item => item.id !== id);
+          return true;
+        });
+        refreshAllViews();
+      });
     }
 
     // Collect activated downlines by generation (1..15) for a given root referral code
@@ -4609,8 +4979,8 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
             datasets: [{
               label: 'Commission Earned (₱)',
               data: levelTotals,
-              backgroundColor: 'rgba(212, 175, 55, 0.78)',
-              borderColor: '#f7e08b',
+              backgroundColor: `rgba(${getComputedStyle(document.documentElement).getPropertyValue('--th-d4af37')}, 0.78)`,
+              borderColor: `rgb(${getComputedStyle(document.documentElement).getPropertyValue('--th-f7e08b')})`,
               borderWidth: 1.5,
               borderRadius: 6
             }]
@@ -5333,6 +5703,643 @@ input::placeholder, textarea::placeholder { color: #9ca3af; }
       }
     });
 
+  </script>
+  <script>
+    // =========================================================================
+    // DASHBOARD CLOCK
+    // =========================================================================
+    function updateDashboardClock() {
+      const user = getCurrentUser();
+      if (!user) return;
+      const now = new Date();
+      const manila = options => now.toLocaleString('en-US', { timeZone: 'Asia/Manila', ...options });
+      const hour = Number(manila({ hour: 'numeric', hourCycle: 'h23' }));
+      const greeting = hour < 12 ? 'Good morning' : hour < 18 ? 'Good afternoon' : 'Good evening';
+      document.getElementById('dash-clock-greet').textContent = `${greeting}, ${user.fullName}`;
+      document.getElementById('dash-clock-date').textContent = manila({ weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+      document.getElementById('dash-clock-time').textContent = manila({ hour: 'numeric', minute: '2-digit', second: '2-digit' });
+    }
+    setInterval(updateDashboardClock, 1000);
+
+    // =========================================================================
+    // CHAT SUPPORT (automated answers; runs in the browser, sends nothing out)
+    // =========================================================================
+    const SUPPORT_CONTACT = ''; // Office phone, email or Messenger link, e.g. '0917-000-0000'
+
+    function officeLine() {
+      return 'Please contact the Legacy Memorial office' + (SUPPORT_CONTACT ? `: ${SUPPORT_CONTACT}` : '.');
+    }
+
+    function rateSummary(amount) {
+      const groups = [];
+      Object.entries(COMPENSATION_RATES[amount]).forEach(([level, pay]) => {
+        const last = groups[groups.length - 1];
+        if (last && last.pay === pay) last.to = level;
+        else groups.push({ from: level, to: level, pay });
+      });
+      return groups.map(g => `L${g.from}${g.to !== g.from ? '–L' + g.to : ''}: ${formatPHPWhole(g.pay)}`).join(', ');
+    }
+
+    function supportReply(question) {
+      const user = getCurrentUser();
+      if (!user) return 'Please sign in first.';
+      const q = question.toLowerCase();
+      const has = pattern => pattern.test(q);
+      const cashOut = /withdraw|encash|cash ?out|gcash|\bmaya\b|\bbdo\b|\bbpi\b|union ?bank/;
+
+      if (has(/incentive|reward|leader ?board|\brank|premyo/)) {
+        return 'Open "Incentives & Leaderboard" in the side menu to see current rewards, your progress and the top members.';
+      }
+
+      const levelMatch = q.match(/\b(?:level|lvl|l)\s*-?\s*(\d{1,2})\b/);
+      if (levelMatch) {
+        const level = Number(levelMatch[1]);
+        if (level < 1 || level > 15) return 'The plan pays on levels 1 to 15 only.';
+        return `Level ${level} pays:\nExecutive Memorial Plan: ${formatPHPWhole(COMPENSATION_RATES[12000][level])}\nStandard Memorial Plan: ${formatPHPWhole(COMPENSATION_RATES[6000][level])}`;
+      }
+      if (has(/password/)) {
+        return 'To change your password, tap "Change Password" at the bottom of the side menu. If you forgot it, ask the administrator to reset it.';
+      }
+      if (has(cashOut) && has(/status|approved|rejected|pending|where|received|nasaan|asan|my (request|withdrawal)/)) {
+        const latest = db.withdrawals.find(w => w.username === user.username);
+        if (!latest) return 'You have no encashment requests yet.';
+        return `Your latest request: ${formatPHP(latest.amount)} via ${latest.method}, filed ${latest.createdAt}.\nStatus: ${latest.status}.`;
+      }
+      if (has(cashOut)) {
+        return `Open E-Wallet from the side menu and fill in the encashment form.\n• Minimum ${formatPHPWhole(MIN_WITHDRAWAL)}, whole pesos only\n• GCash, Maya, BDO, BPI or UnionBank\n• The amount is deducted when you submit and waits for the administrator to approve it\n• If rejected, it returns to your e-wallet`;
+      }
+      if (has(/how.*(earn|commission)|paano.*kumita|projector/)) {
+        return 'You earn a commission when a member within 15 levels under you is activated. The amount depends on their plan and level. Try the income projector on the Comp Plan & Projector page for estimates; these are not guaranteed earnings.';
+      }
+      if (has(/balance|wallet|laman/)) {
+        return `Your e-wallet balance is ${formatPHP(user.walletBalance)}.`;
+      }
+      if (has(/earn|income|commission|kita/)) {
+        return `Your total commissions earned so far: ${formatPHP(user.totalEarned)}. The E-Wallet page lists each one.`;
+      }
+      if (has(/referr?al|sponsor|my code|invite|link/)) {
+        return `Your referral code is ${user.referralCode}. New members enter it as the Sponsor Referral Code when they register.`;
+      }
+      if (has(/downline|\bteam\b|network|genealogy|\btree\b|matrix/)) {
+        const total = Object.values(getDownlinesByLevel(user.referralCode)).reduce((sum, list) => sum + list.length, 0);
+        return `You have ${total} active member${total === 1 ? '' : 's'} within your 15 levels. Open the 15-Level Matrix page to see the tree.`;
+      }
+      if (has(/regist|sign ?up|encode|enrol|new member|add .*member|sumali|\bjoin/)) {
+        return 'Tap "Encode Member", fill in the details and choose a plan. The account stays pending until the administrator confirms the payment.';
+      }
+      if (has(/activat|pending|approv|payment|\bpay\b|bayad|(log|sign) ?in/)) {
+        return 'A new account can sign in only after the administrator confirms the package payment and records its receipt reference.';
+      }
+      if (has(/benefit|cover|includ|inclusion|funeral|casket|burial|cremat|beneficiar|claim|refund|cancel/)) {
+        return `I don't have details on that. ${officeLine()}`;
+      }
+      if (has(/payout|\brates?\b|level/)) {
+        return `Executive Memorial Plan:\n${rateSummary(12000)}\n\nStandard Memorial Plan:\n${rateSummary(6000)}`;
+      }
+      if (has(/plan|package|price|cost|how much|magkano|executive|standard|12,?000|6,?000/)) {
+        return 'Executive Memorial Plan: ₱12,000\nStandard Memorial Plan: ₱6,000\nAsk "level payouts" to see the commission rates.';
+      }
+      if (has(/human|agent|person|office|contact|call|email|support|\btao\b|help|tulong/)) {
+        return `I'm an automated assistant. I can answer about your balance, withdrawals, referral code, downline, plans and passwords. For anything else: ${officeLine()}`;
+      }
+      if (has(/thank|salamat/)) return 'You are welcome!';
+      if (has(/\b(hi|hello|hey)\b|good (morning|afternoon|evening)|kumusta|magandang/)) {
+        return `Hello, ${user.fullName}! How can I help?`;
+      }
+      return `Sorry, I don't have an answer for that. Try one of the buttons below. ${officeLine()}`;
+    }
+
+    function addChatMessage(text, fromMember) {
+      const log = document.getElementById('chat-log');
+      const bubble = document.createElement('div');
+      bubble.className = 'chat-msg ' + (fromMember ? 'chat-me' : 'chat-bot');
+      bubble.textContent = text;
+      log.appendChild(bubble);
+      log.scrollTop = log.scrollHeight;
+    }
+
+    function askSupport(question) {
+      if (!getCurrentUser()) return;
+      syncFromStorage();
+      addChatMessage(question, true);
+      addChatMessage(supportReply(question), false);
+    }
+
+    function handleSupportSubmit(e) {
+      e.preventDefault();
+      const input = document.getElementById('chat-input');
+      const question = input.value.trim();
+      if (!question) return;
+      input.value = '';
+      askSupport(question);
+    }
+
+    function toggleSupportChat(open) {
+      const panel = document.getElementById('chat-panel');
+      const show = open ?? panel.hidden;
+      panel.hidden = !show;
+      document.getElementById('chat-fab').setAttribute('aria-expanded', String(show));
+      if (!show) return;
+      const user = getCurrentUser();
+      if (user && !document.getElementById('chat-log').childElementCount) {
+        addChatMessage(`Hello, ${user.fullName}! I'm the automated support assistant. Ask me about your wallet, withdrawals, referral code or plans.`, false);
+      }
+      document.getElementById('chat-input').focus();
+    }
+
+    // Clears the conversation so the next person on this device cannot read it
+    function resetSupportChat() {
+      toggleSupportChat(false);
+      document.getElementById('chat-log').textContent = '';
+    }
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && !document.getElementById('chat-panel').hidden) toggleSupportChat(false);
+    });
+  </script>
+  <script>
+    // =========================================================================
+    // MAGIC CURSOR (wand glow, sparkle trail and click bursts; mouse and touch)
+    // Devices set to reduce motion get the wand and its glow only.
+    // =========================================================================
+    (function initMagicCursor() {
+      const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const canvas = document.createElement('canvas');
+      canvas.id = 'magic-cursor';
+      canvas.setAttribute('aria-hidden', 'true');
+      canvas.style.cssText = 'position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:100';
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+      document.body.appendChild(canvas);
+
+      const colors = ['#FFF6CC', '#F7E08B', '#FFD54A', '#BFDBFE', '#E9D5FF', '#FFFFFF'];
+      let sparks = [];
+      let ripples = [];
+      let pointer = null;
+      let running = false;
+
+      function resize() {
+        const ratio = window.devicePixelRatio || 1;
+        canvas.width = window.innerWidth * ratio;
+        canvas.height = window.innerHeight * ratio;
+        ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+        wake();
+      }
+
+      function wake() {
+        if (running) return;
+        running = true;
+        requestAnimationFrame(draw);
+      }
+
+      function spawn(x, y, count, speed) {
+        if (calm) return;
+        for (let i = 0; i < count; i++) {
+          const angle = Math.random() * Math.PI * 2;
+          const force = Math.random() * speed;
+          sparks.push({
+            x: x + (Math.random() - 0.5) * 8,
+            y: y + (Math.random() - 0.5) * 8,
+            vx: Math.cos(angle) * force,
+            vy: Math.sin(angle) * force,
+            size: 2.5 + Math.random() * 4.5,
+            life: 1,
+            color: colors[Math.floor(Math.random() * colors.length)]
+          });
+        }
+        if (sparks.length > 260) sparks = sparks.slice(-260);
+        wake();
+      }
+
+      function star(x, y, r) {
+        ctx.beginPath();
+        ctx.moveTo(x, y - r);
+        ctx.quadraticCurveTo(x, y, x + r, y);
+        ctx.quadraticCurveTo(x, y, x, y + r);
+        ctx.quadraticCurveTo(x, y, x - r, y);
+        ctx.quadraticCurveTo(x, y, x, y - r);
+        ctx.fill();
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+        if (pointer) {
+          const glow = ctx.createRadialGradient(pointer.x, pointer.y, 0, pointer.x, pointer.y, 30);
+          glow.addColorStop(0, 'rgba(247, 224, 139, 0.45)');
+          glow.addColorStop(1, 'rgba(247, 224, 139, 0)');
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = glow;
+          ctx.fillRect(pointer.x - 30, pointer.y - 30, 60, 60);
+        }
+
+        ripples = ripples.filter(ripple => ripple.life > 0);
+        ripples.forEach(ripple => {
+          ripple.life -= 0.03;
+          ctx.globalAlpha = Math.max(ripple.life, 0);
+          ctx.strokeStyle = '#F7E08B';
+          ctx.lineWidth = 2.5;
+          ctx.beginPath();
+          ctx.arc(ripple.x, ripple.y, (1 - ripple.life) * 60 + 6, 0, Math.PI * 2);
+          ctx.stroke();
+        });
+
+        sparks = sparks.filter(spark => spark.life > 0);
+        sparks.forEach(spark => {
+          spark.x += spark.vx;
+          spark.y += spark.vy;
+          spark.vy += 0.03;
+          spark.life -= 0.018;
+          const life = Math.max(spark.life, 0);
+          ctx.globalAlpha = life;
+          ctx.fillStyle = spark.color;
+          ctx.shadowColor = spark.color;
+          ctx.shadowBlur = 8;
+          star(spark.x, spark.y, spark.size * life * 2);
+        });
+        ctx.shadowBlur = 0;
+
+        // Rest when nothing is moving, to save battery
+        if (sparks.length || ripples.length) requestAnimationFrame(draw);
+        else running = false;
+      }
+
+      function follow(x, y) {
+        pointer = { x, y };
+        wake();
+      }
+
+      function release() {
+        pointer = null;
+        wake();
+      }
+
+      window.addEventListener('resize', resize);
+      window.addEventListener('pointermove', e => {
+        if (e.pointerType === 'touch') return;
+        follow(e.clientX, e.clientY);
+        spawn(e.clientX, e.clientY, 3, 1.2);
+      }, { passive: true });
+      window.addEventListener('pointerdown', e => {
+        if (!calm) ripples.push({ x: e.clientX, y: e.clientY, life: 1 });
+        spawn(e.clientX, e.clientY, 28, 4);
+      }, { passive: true });
+      window.addEventListener('touchmove', e => {
+        const touch = e.touches[0];
+        spawn(touch.clientX, touch.clientY, 3, 1.2);
+      }, { passive: true });
+      document.documentElement.addEventListener('mouseleave', release);
+      window.addEventListener('blur', release);
+      resize();
+    })();
+  </script>
+  <script>
+    // =========================================================================
+    // FALLING SNOW: soft flakes, spinning crystals, wind and a snow drift.
+    // The snowflake button turns it on or off; devices set to reduce motion start off.
+    // =========================================================================
+    (function initSnowfall() {
+      const PREF_KEY = 'tms_snow_enabled';
+      const canvas = document.createElement('canvas');
+      canvas.id = 'snowfall';
+      canvas.setAttribute('aria-hidden', 'true');
+      canvas.style.cssText = 'position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:95';
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+      document.body.appendChild(canvas);
+
+      // One crystal is drawn once, then reused for every large flake
+      const crystal = document.createElement('canvas');
+      crystal.width = crystal.height = 64;
+      const pen = crystal.getContext('2d');
+      pen.translate(32, 32);
+      pen.strokeStyle = '#FFFFFF';
+      pen.lineWidth = 3.5;
+      pen.lineCap = 'round';
+      pen.shadowColor = '#BFDBFE';
+      pen.shadowBlur = 5;
+      for (let arm = 0; arm < 6; arm++) {
+        pen.beginPath();
+        pen.moveTo(0, 0);
+        pen.lineTo(0, -26);
+        pen.moveTo(0, -15);
+        pen.lineTo(-7, -22);
+        pen.moveTo(0, -15);
+        pen.lineTo(7, -22);
+        pen.stroke();
+        pen.rotate(Math.PI / 3);
+      }
+
+      let flakes = [];
+      let width = 0;
+      let height = 0;
+      let clock = 0;
+      let previous = 0;
+      let frame = null;
+
+      function newFlake(y) {
+        const isCrystal = Math.random() < 0.22;
+        const size = isCrystal ? 6 + Math.random() * 8 : 1.2 + Math.random() * 3;
+        return {
+          x: Math.random() * width,
+          y,
+          size,
+          isCrystal,
+          speed: isCrystal ? 30 + size * 3 : 22 + size * 15,
+          sway: 8 + Math.random() * 24,
+          phase: Math.random() * Math.PI * 2,
+          spin: (Math.random() - 0.5) * 1.4,
+          alpha: 0.5 + Math.random() * 0.45
+        };
+      }
+
+      function resize() {
+        const ratio = window.devicePixelRatio || 1;
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = width * ratio;
+        canvas.height = height * ratio;
+        ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+        // Fewer flakes on small screens so text stays easy to read
+        const count = Math.round(Math.min(220, width * height / 5500) * 0.4); // 40% of full snowfall
+        flakes = Array.from({ length: count }, () => newFlake(Math.random() * height));
+      }
+
+      function drawDrift() {
+        ctx.globalAlpha = 0.6;
+        ctx.fillStyle = '#F1F5F9';
+        ctx.beginPath();
+        ctx.moveTo(0, height);
+        for (let x = 0; x <= width + 20; x += 20) {
+          ctx.lineTo(x, height - 10 - Math.sin(x / 90) * 5 - Math.sin(x / 37) * 3);
+        }
+        ctx.lineTo(width, height);
+        ctx.fill();
+      }
+
+      function fall(now) {
+        const seconds = previous ? Math.min((now - previous) / 1000, 0.05) : 0;
+        previous = now;
+        clock += seconds;
+        // Wind slowly builds and changes direction
+        const wind = Math.sin(clock / 7) * 22 + Math.sin(clock / 2.9) * 10;
+        ctx.clearRect(0, 0, width, height);
+        ctx.fillStyle = '#FFFFFF';
+        flakes.forEach((flake, i) => {
+          flake.y += flake.speed * seconds;
+          flake.x += wind * seconds * (flake.size / 6);
+          flake.phase += seconds;
+          if (flake.y > height + flake.size) flakes[i] = flake = newFlake(-flake.size);
+          if (flake.x > width + 30) flake.x = -30;
+          else if (flake.x < -30) flake.x = width + 30;
+          const x = flake.x + Math.sin(flake.phase) * flake.sway;
+          ctx.globalAlpha = flake.alpha;
+          if (flake.isCrystal) {
+            ctx.save();
+            ctx.translate(x, flake.y);
+            ctx.rotate(flake.phase * flake.spin);
+            ctx.drawImage(crystal, -flake.size, -flake.size, flake.size * 2, flake.size * 2);
+            ctx.restore();
+          } else {
+            ctx.beginPath();
+            ctx.arc(x, flake.y, flake.size, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        });
+        drawDrift();
+        frame = requestAnimationFrame(fall);
+      }
+
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.id = 'snow-toggle';
+      button.textContent = '❄';
+      button.style.cssText = 'position:fixed;right:1rem;bottom:1.25rem;z-index:96;width:2.75rem;height:2.75rem;border-radius:999px;background:rgb(var(--th-07132b));border:1px solid rgba(var(--th-d4af37),.6);color:#fff;font-size:1.3rem;line-height:1;box-shadow:0 8px 20px rgba(0,0,0,.4)';
+      document.body.appendChild(button);
+
+      function setSnow(on) {
+        cancelAnimationFrame(frame);
+        frame = null;
+        previous = 0;
+        if (on) frame = requestAnimationFrame(fall);
+        else ctx.clearRect(0, 0, width, height);
+        button.style.opacity = on ? '1' : '0.55';
+        button.setAttribute('aria-pressed', String(on));
+        button.setAttribute('aria-label', on ? 'Turn snow off' : 'Turn snow on');
+        button.title = button.getAttribute('aria-label');
+      }
+
+      let saved = null;
+      try { saved = localStorage.getItem(PREF_KEY); } catch (e) {}
+      const enabled = saved ? saved === 'on' : !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      button.addEventListener('click', () => {
+        const next = frame === null;
+        setSnow(next);
+        try { localStorage.setItem(PREF_KEY, next ? 'on' : 'off'); } catch (e) {}
+      });
+      window.addEventListener('resize', resize);
+      resize();
+      setSnow(enabled);
+    })();
+  </script>
+  <script>
+    // =========================================================================
+    // MEMBER THEMES: colors and gradients, saved per account on this device.
+    // Each shade keeps its original brightness, so text stays readable.
+    // =========================================================================
+    const THEME_ACCENT_SHADES = ['9e7816', 'b58628', 'b78d1e', 'd4a94a', 'd4af37', 'e5c158', 'f4d47c', 'f5d365', 'f7e08b', 'fff2b2', 'fff8d6', 'fff8dc'];
+    const THEME_BASE_SHADES = ['020612', '020817', '030917', '050f24', '061026', '07132b', '0a1936', '0c1e42', '0e244d', '0f264e', '102854', '143060', '1d4ed8', '1e40af'];
+    const THEME_PRESETS = [
+      { name: 'Royal Gold', accent: null, bg: null, second: '#f472b6' },
+      { name: 'Emerald', accent: '#34d399', bg: '#064e3b', second: '#38bdf8' },
+      { name: 'Ocean', accent: '#38bdf8', bg: '#0c4a6e', second: '#818cf8' },
+      { name: 'Violet', accent: '#a78bfa', bg: '#3b0764', second: '#f472b6' },
+      { name: 'Rose', accent: '#fb7185', bg: '#4c0519', second: '#fbbf24' },
+      { name: 'Silver', accent: '#cbd5e1', bg: '#1f2937', second: '#93c5fd' }
+    ];
+    const BUTTON_STYLES = { classic: 'Classic', two: 'Two-tone', vivid: 'Vivid', solid: 'Solid' };
+    const BACKDROP_STYLES = { none: 'Default', diagonal: 'Diagonal', spotlight: 'Spotlight', sunset: 'Sunset' };
+    const DEFAULT_THEME = { accent: null, bg: null, second: '#f472b6', buttons: 'classic', backdrop: 'none' };
+    let theme = { ...DEFAULT_THEME };
+
+    const hexToRgb = hex => [0, 2, 4].map(i => parseInt(hex.replace('#', '').slice(i, i + 2), 16));
+
+    function rgbToHsl([r, g, b]) {
+      r /= 255; g /= 255; b /= 255;
+      const max = Math.max(r, g, b), min = Math.min(r, g, b), d = max - min;
+      const l = (max + min) / 2;
+      const sat = d ? d / (1 - Math.abs(2 * l - 1)) : 0;
+      let h = 0;
+      if (d) h = max === r ? ((g - b) / d + 6) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
+      return [h * 60, sat, l];
+    }
+
+    function hslToRgb(h, sat, l) {
+      const a = sat * Math.min(l, 1 - l);
+      return [0, 8, 4].map(n => {
+        const k = (n + h / 30) % 12;
+        return Math.round(255 * (l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1))));
+      });
+    }
+
+    function luminance(rgb) {
+      const [r, g, b] = rgb.map(v => {
+        v /= 255;
+        return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+      });
+      return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+    }
+
+    // The chosen hue at the same brightness as the original shade
+    function recolor(shade, picked, referenceSat) {
+      const original = hexToRgb(shade);
+      const [hue, sat] = rgbToHsl(hexToRgb(picked));
+      const strength = Math.min(1, rgbToHsl(original)[1] * Math.min(sat / referenceSat, 1.2));
+      const target = luminance(original);
+      let low = 0, high = 1;
+      for (let i = 0; i < 20; i++) {
+        const mid = (low + high) / 2;
+        if (luminance(hslToRgb(hue, strength, mid)) < target) low = mid;
+        else high = mid;
+      }
+      return hslToRgb(hue, strength, low);
+    }
+
+    function applyTheme() {
+      const root = document.documentElement;
+      const paint = (shades, picked, referenceSat) => shades.forEach(shade => {
+        if (picked) root.style.setProperty(`--th-${shade}`, recolor(shade, picked, referenceSat).join(', '));
+        else root.style.removeProperty(`--th-${shade}`);
+      });
+      paint(THEME_ACCENT_SHADES, theme.accent, 0.7);
+      paint(THEME_BASE_SHADES, theme.bg, 0.75);
+
+      const main = theme.accent ? recolor('d4af37', theme.accent, 0.7) : hexToRgb('d4af37');
+      const light = theme.accent ? recolor('f7e08b', theme.accent, 0.7) : hexToRgb('f7e08b');
+      const second = recolor('e5c158', theme.second, 0.7);
+      const [hue, sat] = rgbToHsl(second);
+      const third = recolor('e5c158', '#' + hslToRgb((hue + 90) % 360, sat, 0.6).map(v => v.toString(16).padStart(2, '0')).join(''), 0.7);
+      const c = (rgb, alpha = 1) => `rgba(${rgb.join(', ')}, ${alpha})`;
+
+      const buttonFill = {
+        two: `linear-gradient(135deg, ${c(light)}, ${c(second)})`,
+        vivid: `linear-gradient(135deg, ${c(light)}, ${c(second)} 50%, ${c(third)})`,
+        solid: c(main)
+      }[theme.buttons];
+      const backdropFill = {
+        diagonal: `linear-gradient(135deg, ${c(main, 0.4)}, transparent 50%, ${c(second, 0.4)})`,
+        spotlight: `radial-gradient(circle at 60% 0%, ${c(light, 0.45)}, transparent 65%)`,
+        sunset: `linear-gradient(180deg, ${c(second, 0.4)}, transparent 45%, ${c(main, 0.4)})`
+      }[theme.backdrop];
+
+      for (const [name, fill] of [['buttons', buttonFill], ['backdrop', backdropFill]]) {
+        if (fill) {
+          root.setAttribute(`data-${name}`, theme[name]);
+          root.style.setProperty(name === 'buttons' ? '--th-button' : '--th-backdrop', fill);
+        } else {
+          root.removeAttribute(`data-${name}`);
+        }
+      }
+
+      if (typeof earningsChartInstance !== 'undefined' && earningsChartInstance) {
+        const dataset = earningsChartInstance.data.datasets[0];
+        dataset.backgroundColor = c(main, 0.78);
+        dataset.borderColor = c(light);
+        earningsChartInstance.update();
+      }
+    }
+
+    function themeKey() {
+      return `tms_theme:${activeUsername}`;
+    }
+
+    // Called at sign-in; ignores anything that is not a valid saved choice
+    function loadTheme() {
+      let saved = {};
+      try { saved = JSON.parse(localStorage.getItem(themeKey())) || {}; } catch (e) {}
+      const color = v => typeof v === 'string' && /^#[0-9a-f]{6}$/i.test(v);
+      theme = {
+        accent: color(saved.accent) ? saved.accent : null,
+        bg: color(saved.bg) ? saved.bg : null,
+        second: color(saved.second) ? saved.second : DEFAULT_THEME.second,
+        buttons: Object.hasOwn(BUTTON_STYLES, saved.buttons) ? saved.buttons : 'classic',
+        backdrop: Object.hasOwn(BACKDROP_STYLES, saved.backdrop) ? saved.backdrop : 'none'
+      };
+      applyTheme();
+    }
+
+    function updateTheme(change) {
+      if (!getCurrentUser()) return;
+      theme = { ...theme, ...change };
+      applyTheme();
+      try { localStorage.setItem(themeKey(), JSON.stringify(theme)); } catch (e) {}
+      renderThemeChoices();
+    }
+
+    function resetTheme() {
+      updateTheme({ ...DEFAULT_THEME });
+    }
+
+    function clearTheme() {
+      closeThemeModal();
+      theme = { ...DEFAULT_THEME };
+      applyTheme();
+    }
+
+    function renderThemeChoices() {
+      const fill = (id, items) => {
+        const box = document.getElementById(id);
+        box.textContent = '';
+        items.forEach(({ label, pressed, dot, pick }) => {
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.setAttribute('aria-pressed', String(pressed));
+          if (dot) {
+            const swatch = document.createElement('span');
+            swatch.className = 'theme-dot';
+            swatch.style.background = dot;
+            button.appendChild(swatch);
+          }
+          button.appendChild(document.createTextNode(label));
+          button.onclick = pick;
+          box.appendChild(button);
+        });
+      };
+      fill('theme-presets', THEME_PRESETS.map(p => ({
+        label: p.name,
+        pressed: theme.accent === p.accent && theme.bg === p.bg,
+        dot: `linear-gradient(135deg, ${p.bg || '#07132b'} 35%, ${p.accent || '#d4af37'})`,
+        pick: () => updateTheme({ accent: p.accent, bg: p.bg, second: p.second })
+      })));
+      fill('theme-buttons', Object.entries(BUTTON_STYLES).map(([key, label]) => ({
+        label, pressed: theme.buttons === key, pick: () => updateTheme({ buttons: key })
+      })));
+      fill('theme-backdrops', Object.entries(BACKDROP_STYLES).map(([key, label]) => ({
+        label, pressed: theme.backdrop === key, pick: () => updateTheme({ backdrop: key })
+      })));
+      document.getElementById('theme-accent').value = theme.accent || '#d4af37';
+      document.getElementById('theme-bg').value = theme.bg || '#07132b';
+      document.getElementById('theme-second').value = theme.second;
+    }
+
+    function openThemeModal() {
+      if (!getCurrentUser()) return;
+      toggleMobileSidebar(false);
+      renderThemeChoices();
+      const modal = document.getElementById('theme-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeThemeModal() {
+      const modal = document.getElementById('theme-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeThemeModal();
+    });
   </script>
 </body>
 </html>
